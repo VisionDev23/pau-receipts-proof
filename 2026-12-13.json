@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-13T07:14:40",
+  "day": "2026-12-13",
+  "day_root": "bfede509d3a18115ae058cd14fe1282adacdd6c1ab014730cc21dbb9062a7739",
+  "hash_count": 4,
+  "hashes": [
+    "61c1e83bf9b51ed68c846f33d85be450bf1756ef3d3c809bc86552f67ccd5720",
+    "7e0ec081e7f43da2648b178d870f51190aa17e5d476cbe971a4bc9ae9c61a9ad",
+    "9fd19227faf107ef741edc7a206b8b69ad2dbeafa6713b3b3977943d2e81f5ea",
+    "c4021e005fa805d805456b402f5ccc0a238e69920207f18d06bb73bdfc396b93"
+  ],
+  "prev_root": "5bc4ce03bd79dbc5a7bf71beef0a1666c5b8ec3c1b969ccdd9f14097cce06d7d"
+}
