@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-12-25T07:14:45",
+  "day": "2026-12-25",
+  "day_root": "5d4ed799a7b3340b986f3f7c82c1f1693d9c5330bbfd7e7d5d30d5ef8b9ae977",
+  "hash_count": 2,
+  "hashes": [
+    "6ccf423400d05525573e08e06a6434cbbd892953a929b40472784a2d2acdd354",
+    "fc1133ce856afe6698d4a1a04765da9f4d0af6d98db911ae3e2d3da8f24f8a1e"
+  ],
+  "prev_root": "e61bd2f6124e574d9e0662209220e8d9b4aa46b934f1e5f524c36df6080fa8d9"
+}
